@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Clean architectural house / doorway monogram -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,24 L27,46 L33,46 L33,77 C33,79.2 34.8,81 37,81 L71,81 C73.2,81 75,79.2 75,77 L75,46 L81,46 Z" />
+    <path
+        android:fillColor="#1D6857"
+        android:pathData="M45,51 L63,51 C64.1,51 65,51.9 65,53 L65,81 L43,81 L43,53 C43,51.9 43.9,51 45,51 Z" />
+    <path
+        android:fillColor="#EDF5F1"
+        android:pathData="M54,34 C56.2,34 58,35.8 58,38 C58,40.2 56.2,42 54,42 C51.8,42 50,40.2 50,38 C50,35.8 51.8,34 54,34 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M58.5,64 C59.6,64 60.5,64.9 60.5,66 C60.5,67.1 59.6,68 58.5,68 C57.4,68 56.5,67.1 56.5,66 C56.5,64.9 57.4,64 58.5,64 Z" />
+</vector>

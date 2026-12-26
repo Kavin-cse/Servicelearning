@@ -1,0 +1,13 @@
+node_modules/
+.next/
+.env*
+!.env.example
+supabase/.temp/
+supabase/.branches/
+backups/
+*.dump
+*.xlsx
+coverage/
+test-results/
+
+*.tsbuildinfo
