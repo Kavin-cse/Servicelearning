@@ -1,0 +1,11 @@
+# Secrets & local cloud configs
+.aws/
+.env
+
+# Backup archives
+*.zip
+
+# Virtual environments & caches
+.venv/
+__pycache__/
+*.pyc
